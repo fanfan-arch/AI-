@@ -1,0 +1,5 @@
+{
+  "name": "Dali Grid AI Predictor",
+  "description": "A renewable energy forecasting system for the Dali Power Grid. It simulates retraining on historical weather data to provide high-precision 24-hour power generation forecasts.",
+  "requestFramePermissions": []
+}
